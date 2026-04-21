@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          default-filters:
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+jwt:
+  TOKEN_SECRET: ${TOKEN_SECRET:MTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNAo=}
+
+auth:
+  header: Authorization
+
+websocket:
+  allowed-origins: http://localhost:5173

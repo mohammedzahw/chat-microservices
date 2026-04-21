@@ -1,0 +1,35 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: chat-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/chat_service?createDatabaseIfNotExist=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+jwt:
+  TOKEN_SECRET: ${TOKEN_SECRET:MTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNAo=}
+
+auth:
+  header: Authorization
+
+websocket:
+  allowed-origins: http://localhost:5173
+
+springdoc:
+  api-docs:
+    path: /public/conversations/v3/api-docs
+  swagger-ui:
+    path: /public/conversations/swagger-ui.html
