@@ -5181,3 +5181,22 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot c
 2026-04-21 18:13:11 INFO  c.e.log_service.service.LogService - Log received: LogEvent(service=user-service, message=Security config built successfully, level=INFO, timestamp=2026-04-21T18:13:11.533056687)
 2026-04-21 18:13:14 INFO  c.e.log_service.service.LogService - Log received: LogEvent(service=api-service, message=Security config built, level=INFO, timestamp=2026-04-21T18:13:14.406889222)
 2026-04-21 18:13:17 INFO  c.e.log_service.service.LogService - Log received: LogEvent(service=user-service, message=Security config built successfully, level=INFO, timestamp=2026-04-21T18:13:17.042165397)
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-log-group-1, groupId=log-group] Revoke previously assigned partitions logs-0
+2026-04-21 18:41:53 INFO  o.s.k.l.KafkaMessageListenerContainer - log-group: partitions revoked: [logs-0]
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-log-group-1, groupId=log-group] Member consumer-log-group-1-b01511bb-e8f7-491a-ab59-4645d447b3dc sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-log-group-1, groupId=log-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-log-group-1, groupId=log-group] Request joining group due to: consumer pro-actively leaving the group
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-log-group-1, groupId=log-group] Unsubscribed all topics or patterns and assigned partitions
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-log-group-1, groupId=log-group] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-04-21 18:41:53 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-log-group-1, groupId=log-group] Request joining group due to: consumer pro-actively leaving the group
+2026-04-21 18:41:53 INFO  o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2026-04-21 18:41:53 INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-04-21 18:41:53 INFO  o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-04-21 18:41:53 INFO  o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2026-04-21 18:41:53 INFO  o.a.kafka.common.utils.AppInfoParser - App info kafka.consumer for consumer-log-group-1 unregistered
+2026-04-21 18:41:53 INFO  o.s.k.l.KafkaMessageListenerContainer - log-group: Consumer stopped
+2026-04-21 18:41:53 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 18:41:53 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 18:41:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-21 18:41:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-21 18:41:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
