@@ -1,6 +1,5 @@
 package com.example.chat_service.config;
 
-import com.example.chat_service.conversation.dto.LogEvent;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.lang.NonNull;
@@ -17,6 +16,7 @@ import org.springframework.web.socket.config.annotation.EnableWebSocketMessageBr
 import org.springframework.web.socket.config.annotation.StompEndpointRegistry;
 import org.springframework.web.socket.config.annotation.WebSocketMessageBrokerConfigurer;
 
+import com.example.chat_service.dto.LogEvent;
 import com.example.chat_service.security.TokenUtil;
 
 import lombok.RequiredArgsConstructor;

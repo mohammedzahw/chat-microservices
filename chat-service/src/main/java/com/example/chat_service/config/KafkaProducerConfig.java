@@ -27,11 +27,13 @@ public class KafkaProducerConfig {
         return props;
     }
 
+    @SuppressWarnings("null")
     @Bean
     public ProducerFactory<String, Object> producerFactory() {
         return new DefaultKafkaProducerFactory<>(producerConfig());
     }
 
+    @SuppressWarnings("null")
     @Bean
     public KafkaTemplate<String, Object> kafkaTemplate(ProducerFactory<String, Object> producerFactory) {
         return new KafkaTemplate<>(producerFactory);

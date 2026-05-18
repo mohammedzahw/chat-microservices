@@ -5,8 +5,8 @@ import org.springframework.messaging.simp.stomp.StompHeaderAccessor;
 import org.springframework.stereotype.Component;
 import org.springframework.web.socket.messaging.SessionConnectEvent;
 
-import com.example.chat_service.conversation.service.MessageService;
 import com.example.chat_service.security.TokenUtil;
+import com.example.chat_service.service.MessageService;
 
 import lombok.RequiredArgsConstructor;
 

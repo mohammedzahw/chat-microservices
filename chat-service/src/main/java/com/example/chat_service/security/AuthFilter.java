@@ -9,7 +9,7 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.web.filter.OncePerRequestFilter;
 
-import com.example.chat_service.conversation.dto.LogEvent;
+import com.example.chat_service.dto.LogEvent;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
